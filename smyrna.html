@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Guesthouse in Smyrna | Idan Properties</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">Idan Properties</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#properties">Properties</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+                <li class="theme-toggle" onclick="toggleTheme()">
+                    <span>☀️</span>
+                    <div class="toggle-switch"></div>
+                    <span>🌙</span>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="property-hero">
+        <div class="container">
+            <a href="index.html" class="back-button">
+                ← Back to Properties
+            </a>
+
+            <div class="property-details">
+                <div class="property-info">
+                    <h1>Modern Guesthouse in Smyrna</h1>
+                    <div class="property-meta">
+                        <div class="meta-item">
+                            <span>📍</span>
+                            <span>Smyrna, Georgia</span>
+                        </div>
+                        <div class="meta-item">
+                            <span>⭐</span>
+                            <span>5.0 Rating</span>
+                        </div>
+                        <div class="meta-item">
+                            <span>🏠</span>
+                            <span>Entire Guesthouse</span>
+                        </div>
+                    </div>
+
+                    <p style="color: var(--dark-gray); font-size: 1.1rem; line-height: 1.7; margin-bottom: 2rem;">
+                        Experience the perfect blend of comfort and style in
+                        this beautifully appointed guesthouse. Located in
+                        the heart of Smyrna, this property offers easy
+                        access to Atlanta while providing a peaceful retreat
+                        for your stay.
+                    </p>
+
+                    <h3
+                        style="font-family: 'Space Grotesk', sans-serif; font-size: 1.3rem; color: var(--pure-black); margin-bottom: 1rem;">
+                        Property
+                        Features</h3>
+                    <ul class="features-list">
+                        <li>2 Comfortable Bedrooms</li>
+                        <li>1 Full Bathroom</li>
+                        <li>Fully Equipped Kitchen</li>
+                        <li>Private Parking</li>
+                        <li>High-Speed WiFi</li>
+                        <li>Smart TV & Streaming</li>
+                        <li>Air Conditioning & Heating</li>
+                        <li>Washer & Dryer</li>
+                        <li>Outdoor Space</li>
+                        <li>Professional Cleaning</li>
+                    </ul>
+
+                    <h3
+                        style="font-family: 'Space Grotesk', sans-serif; font-size: 1.3rem; color: var(--pure-black); margin: 2rem 0 1rem;">
+                        Location
+                        Highlights</h3>
+                    <p style="color: var(--dark-gray); line-height: 1.7;">
+                        Perfectly positioned in Smyrna with convenient
+                        access to major highways, shopping, and dining. Just
+                        minutes from the Silver Comet Trail and a short
+                        drive to downtown Atlanta and Hartsfield-Jackson
+                        Airport.
+                    </p>
+                </div>
+
+                <div class="booking-section">
+                    <h3>Book This Property</h3>
+
+                    <div class="property-gallery">
+                        <div class="main-image">
+                            <img src="images/smyrnaBsMnt/smyrnaBsMnt5.png" alt="Main property view" id="mainImage">
+                        </div>
+                        <div class="thumbnail-grid">
+                            <img src="images/smyrnaBsMnt/smyrnaBsMnt5.png" alt="Living room" class="thumbnail active"
+                                onclick="changeMainImage(this)">
+                            <img src="images/smyrnaBsMnt/smyrnaBsMnt6.png" alt="Kitchen" class="thumbnail"
+                                onclick="changeMainImage(this)">
+                            <img src="images/smyrnaBsMnt/smyrnaBsMnt1.png" alt="Bedroom" class="thumbnail"
+                                onclick="changeMainImage(this)">
+                            <img src="images/smyrnaBsMnt/smyrnaBsMnt2.png" alt="Bathroom" class="thumbnail"
+                                onclick="changeMainImage(this)">
+                            <img src="images/smyrnaBsMnt/smyrnaBsMnt4.png" alt="Exterior" class="thumbnail"
+                                onclick="changeMainImage(this)">
+                            <img src="images/smyrnaBsMnt/smyrnaBsMnt3.png" alt="Amenities" class="thumbnail"
+                                onclick="changeMainImage(this)">
+                        </div>
+                    </div>
+                    <div class="booking-links">
+                        <a href="https://www.airbnb.com/rooms/1273439889870302406" target="_blank" class="booking-link">
+                            <div>
+                                <div class="platform-name">Airbnb</div>
+                                <div class="platform-desc">Short-term stays
+                                    • Instant booking</div>
+                            </div>
+                            <span>→</span>
+                        </a>
+                        <a href="mailto:contact@properties.com" class="booking-link">
+                            <div>
+                                <div class="platform-name">Direct
+                                    Booking</div>
+                                <div class="platform-desc">Best rates •
+                                    Personalized service</div>
+                            </div>
+                            <span>→</span>
+                        </a>
+                    </div>
+
+                    <div style="margin-top: 2rem; padding-top: 2rem; border-top: 1px solid var(--mid-gray);">
+                        <h4
+                            style="font-family: 'Space Grotesk', sans-serif; font-size: 1.1rem; color: var(--pure-black); margin-bottom: 1rem;">
+                            Quick
+                            Info</h4>
+                        <div
+                            style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; font-size: 0.9rem; color: var(--dark-gray);">
+                            <div>Check-in: 3:00 PM</div>
+                            <div>Check-out: 11:00 AM</div>
+                            <div>Min Stay: 2 nights</div>
+                            <div>Max Guests: 4</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        function toggleTheme() {
+            const html = document.documentElement;
+            const currentTheme = html.getAttribute('data-theme');
+            const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+
+            html.setAttribute('data-theme', newTheme);
+            localStorage.setItem('theme', newTheme);
+        }
+
+        function loadTheme() {
+            const savedTheme = localStorage.getItem('theme') || 'light';
+            document.documentElement.setAttribute('data-theme', savedTheme);
+        }
+
+        loadTheme();
+        // Add this to the script section of each property page
+        function changeMainImage(thumbnail) {
+            // Remove active class from all thumbnails
+            document.querySelectorAll('.thumbnail').forEach(thumb => {
+                thumb.classList.remove('active');
+            });
+
+            // Add active class to clicked thumbnail
+            thumbnail.classList.add('active');
+
+            // Change main image
+            const mainImage = document.getElementById('mainImage');
+            mainImage.src = thumbnail.src;
+            mainImage.alt = thumbnail.alt;
+
+            // Add smooth transition effect
+            mainImage.style.opacity = '0.5';
+            setTimeout(() => {
+                mainImage.style.opacity = '1';
+            }, 150);
+        }
+    </script>
+</body>
+
+</html>
